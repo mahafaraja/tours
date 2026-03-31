@@ -1,0 +1,10 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.nav-link.active {
+    color: #ffc107 !important;
+    border-bottom: 2px solid #ffc107;
+}
+.navbar-brand {
+    letter-spacing: 1px;
+}
